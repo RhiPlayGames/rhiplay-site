@@ -29,3 +29,6 @@ footer a{color:var(--orange);text-decoration:underline}
 .btn,button{font-weight:500}
 .skip:focus{color:#fff}
 @media(max-width:520px){.legacy-content h1{font-size:42px}}
+
+/* Main play CTA uses the actual First Guess brand artwork. */
+.primary-play{background:#111;border:3px solid #FE5E02;flex-direction:column;gap:10px;padding:18px 26px;color:#fff;max-width:100%;width:min(470px,100%);border-radius:12px}.primary-play img{display:block;width:100%;height:auto;max-width:400px;object-fit:contain}.primary-play .play-label{font:500 25px/1.2 Oswald,Arial,sans-serif;color:#fff;letter-spacing:1px}.primary-play:hover{background:#111;border-color:#ff9b63;box-shadow:0 0 0 2px #FE5E02}.btn.secondary{color:#202124;background:#fff;border:2px solid #FE5E02;font-family:Oswald,Arial,sans-serif;font-weight:500;text-decoration:none;max-width:100%;text-align:center}.btn.secondary:hover{background:#fff0e6}.card .btn{margin:4px 8px 4px 0}.hero .actions{align-items:center}.card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}@media(max-width:650px){.hero .primary-play{width:100%;padding:16px}.hero .actions>.btn.secondary{width:100%}}
