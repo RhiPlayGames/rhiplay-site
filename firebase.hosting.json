@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "first-guess-main-rhiplay",
+    "public": ".",
+    "ignore": [
+      "firebase.hosting.json",
+      "firebase.json",
+      "README.md",
+      "**/.*",
+      "**/node_modules/**",
+      "docs/**"
+    ]
+  }
+}
