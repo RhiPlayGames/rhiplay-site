@@ -1,0 +1,974 @@
+[
+  {
+    "name": "phone",
+    "result": [
+      {
+        "route": "",
+        "layout": {
+          "title": "Original trivia and puzzle games | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "CHALLENGE YOUR MIND.\nPLAY YOUR WAY.",
+          "adTags": 1
+        }
+      },
+      {
+        "route": "about.html",
+        "layout": {
+          "title": "About | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "RHIPLAY GAMES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "how-to-play.html",
+        "layout": {
+          "title": "How to Play",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "HOW TO PLAY FIRST GUESS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "game-modes.html",
+        "layout": {
+          "title": "First Guess Game Modes",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "FIRST GUESS GAME MODES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "critter-tumble.html",
+        "layout": {
+          "title": "Critter Tumble | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "CRITTER TUMBLE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "science.html",
+        "layout": {
+          "title": "Science & nature quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "SCIENCE & NATURE",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Heart",
+            "Answer: Elastic potential energy",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "geography.html",
+        "layout": {
+          "title": "Geography quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "GEOGRAPHY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Danube",
+            "Answer: Wellington",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "history.html",
+        "layout": {
+          "title": "History quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "HISTORY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: 1666",
+            "Answer: Pompeii",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "animals.html",
+        "layout": {
+          "title": "Animal kingdom quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "ANIMAL KINGDOM",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Bats",
+            "Answer: Bamboo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "music.html",
+        "layout": {
+          "title": "Music quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "MUSIC",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Loud",
+            "Answer: Liverpool",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "film.html",
+        "layout": {
+          "title": "Film & TV quiz | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "FILM & TV",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: The Wizard of Oz",
+            "Answer: Nostromo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "daily-trivia.html",
+        "layout": {
+          "title": "Daily trivia | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "FIVE QUESTIONS FOR TODAY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 5,
+          "score": "60 points · 5 of 5 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Suez Canal",
+            "Answer: Narwhal"
+          ]
+        }
+      },
+      {
+        "route": "delete-account.html",
+        "layout": {
+          "title": "Delete Account | RhiPlay",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "DELETE ACCOUNT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "faq.html",
+        "layout": {
+          "title": "First Guess FAQs",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "FREQUENTLY ASKED QUESTIONS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "first-guess.html",
+        "layout": {
+          "title": "First Guess | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "CAN YOU GET IT RIGHT FIRST TIME?",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "privacy.html",
+        "layout": {
+          "title": "Privacy Policy | RhiPlay",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "PRIVACY POLICY",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "support.html",
+        "layout": {
+          "title": "Support | RhiPlay",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "SUPPORT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "terms.html",
+        "layout": {
+          "title": "Terms of Use | RhiPlay",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "TERMS OF USE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "trivia.html",
+        "layout": {
+          "title": "Trivia quizzes | RhiPlay Games",
+          "scrollWidth": 390,
+          "width": 390,
+          "h1": "TEST YOUR KNOWLEDGE",
+          "adTags": 0
+        }
+      }
+    ],
+    "ads": [
+      "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612020101/show_ads_impl.js",
+      "fundingchoicesmessages.google.com/i/ca-pub-7631014531679161",
+      "fundingchoicesmessages.google.com/el/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]"
+    ],
+    "exceptions": [],
+    "adAuctions": 0
+  },
+  {
+    "name": "tablet",
+    "result": [
+      {
+        "route": "",
+        "layout": {
+          "title": "Original trivia and puzzle games | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "CHALLENGE YOUR MIND.\nPLAY YOUR WAY.",
+          "adTags": 1
+        }
+      },
+      {
+        "route": "about.html",
+        "layout": {
+          "title": "About | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "RHIPLAY GAMES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "how-to-play.html",
+        "layout": {
+          "title": "How to Play",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "HOW TO PLAY FIRST GUESS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "game-modes.html",
+        "layout": {
+          "title": "First Guess Game Modes",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "FIRST GUESS GAME MODES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "critter-tumble.html",
+        "layout": {
+          "title": "Critter Tumble | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "CRITTER TUMBLE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "science.html",
+        "layout": {
+          "title": "Science & nature quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "SCIENCE & NATURE",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Heart",
+            "Answer: Elastic potential energy",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "geography.html",
+        "layout": {
+          "title": "Geography quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "GEOGRAPHY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Danube",
+            "Answer: Wellington",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "history.html",
+        "layout": {
+          "title": "History quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "HISTORY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: 1666",
+            "Answer: Pompeii",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "animals.html",
+        "layout": {
+          "title": "Animal kingdom quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "ANIMAL KINGDOM",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Bats",
+            "Answer: Bamboo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "music.html",
+        "layout": {
+          "title": "Music quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "MUSIC",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Loud",
+            "Answer: Liverpool",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "film.html",
+        "layout": {
+          "title": "Film & TV quiz | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "FILM & TV",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: The Wizard of Oz",
+            "Answer: Nostromo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "daily-trivia.html",
+        "layout": {
+          "title": "Daily trivia | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "FIVE QUESTIONS FOR TODAY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 5,
+          "score": "60 points · 5 of 5 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Suez Canal",
+            "Answer: Narwhal"
+          ]
+        }
+      },
+      {
+        "route": "delete-account.html",
+        "layout": {
+          "title": "Delete Account | RhiPlay",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "DELETE ACCOUNT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "faq.html",
+        "layout": {
+          "title": "First Guess FAQs",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "FREQUENTLY ASKED QUESTIONS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "first-guess.html",
+        "layout": {
+          "title": "First Guess | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "CAN YOU GET IT RIGHT FIRST TIME?",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "privacy.html",
+        "layout": {
+          "title": "Privacy Policy | RhiPlay",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "PRIVACY POLICY",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "support.html",
+        "layout": {
+          "title": "Support | RhiPlay",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "SUPPORT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "terms.html",
+        "layout": {
+          "title": "Terms of Use | RhiPlay",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "TERMS OF USE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "trivia.html",
+        "layout": {
+          "title": "Trivia quizzes | RhiPlay Games",
+          "scrollWidth": 785,
+          "width": 800,
+          "h1": "TEST YOUR KNOWLEDGE",
+          "adTags": 0
+        }
+      }
+    ],
+    "ads": [
+      "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612020101/show_ads_impl.js",
+      "fundingchoicesmessages.google.com/i/ca-pub-7631014531679161",
+      "fundingchoicesmessages.google.com/el/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]"
+    ],
+    "exceptions": [],
+    "adAuctions": 0
+  },
+  {
+    "name": "desktop",
+    "result": [
+      {
+        "route": "",
+        "layout": {
+          "title": "Original trivia and puzzle games | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "CHALLENGE YOUR MIND.\nPLAY YOUR WAY.",
+          "adTags": 1
+        }
+      },
+      {
+        "route": "about.html",
+        "layout": {
+          "title": "About | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "RHIPLAY GAMES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "how-to-play.html",
+        "layout": {
+          "title": "How to Play",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "HOW TO PLAY FIRST GUESS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "game-modes.html",
+        "layout": {
+          "title": "First Guess Game Modes",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "FIRST GUESS GAME MODES",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "critter-tumble.html",
+        "layout": {
+          "title": "Critter Tumble | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "CRITTER TUMBLE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "science.html",
+        "layout": {
+          "title": "Science & nature quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "SCIENCE & NATURE",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Heart",
+            "Answer: Elastic potential energy",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "geography.html",
+        "layout": {
+          "title": "Geography quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "GEOGRAPHY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Danube",
+            "Answer: Wellington",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "history.html",
+        "layout": {
+          "title": "History quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "HISTORY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: 1666",
+            "Answer: Pompeii",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "animals.html",
+        "layout": {
+          "title": "Animal kingdom quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "ANIMAL KINGDOM",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Bats",
+            "Answer: Bamboo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "music.html",
+        "layout": {
+          "title": "Music quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "MUSIC",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Loud",
+            "Answer: Liverpool",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "film.html",
+        "layout": {
+          "title": "Film & TV quiz | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "FILM & TV",
+          "adTags": 0
+        },
+        "play": {
+          "count": 12,
+          "score": "270 points · 12 of 12 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: The Wizard of Oz",
+            "Answer: Nostromo",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points.",
+            "Correct! +30 points."
+          ]
+        }
+      },
+      {
+        "route": "daily-trivia.html",
+        "layout": {
+          "title": "Daily trivia | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "FIVE QUESTIONS FOR TODAY",
+          "adTags": 0
+        },
+        "play": {
+          "count": 5,
+          "score": "60 points · 5 of 5 completed",
+          "complete": [
+            "Correct! +30 points.",
+            "Correct! +20 points.",
+            "Correct! +10 points.",
+            "Answer: Suez Canal",
+            "Answer: Narwhal"
+          ]
+        }
+      },
+      {
+        "route": "delete-account.html",
+        "layout": {
+          "title": "Delete Account | RhiPlay",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "DELETE ACCOUNT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "faq.html",
+        "layout": {
+          "title": "First Guess FAQs",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "FREQUENTLY ASKED QUESTIONS",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "first-guess.html",
+        "layout": {
+          "title": "First Guess | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "CAN YOU GET IT RIGHT FIRST TIME?",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "privacy.html",
+        "layout": {
+          "title": "Privacy Policy | RhiPlay",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "PRIVACY POLICY",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "support.html",
+        "layout": {
+          "title": "Support | RhiPlay",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "SUPPORT",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "terms.html",
+        "layout": {
+          "title": "Terms of Use | RhiPlay",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "TERMS OF USE",
+          "adTags": 0
+        }
+      },
+      {
+        "route": "trivia.html",
+        "layout": {
+          "title": "Trivia quizzes | RhiPlay Games",
+          "scrollWidth": 1425,
+          "width": 1440,
+          "h1": "TEST YOUR KNOWLEDGE",
+          "adTags": 0
+        }
+      }
+    ],
+    "ads": [
+      "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+      "fundingchoicesmessages.google.com/i/ca-pub-7631014531679161",
+      "fundingchoicesmessages.google.com/el/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]",
+      "fundingchoicesmessages.google.com/f/[redacted]"
+    ],
+    "exceptions": [],
+    "adAuctions": 0
+  }
+]

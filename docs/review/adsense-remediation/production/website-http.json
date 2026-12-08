@@ -1,0 +1,330 @@
+{
+  "pages": 19,
+  "structuredData": 12,
+  "checks": [
+    {
+      "url": "https://rhiplaygames.com/sitemap.xml",
+      "status": 200,
+      "final": "https://rhiplaygames.com/sitemap.xml",
+      "contentType": "application/xml",
+      "sha256": "686c8d899e8f73547d6700fb9c94dcde0f47951317fe59b8175948c08fdf9d46"
+    },
+    {
+      "url": "https://rhiplaygames.com/",
+      "status": 200,
+      "final": "https://rhiplaygames.com/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4"
+    },
+    {
+      "url": "https://rhiplaygames.com/first-guess.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/first-guess.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "bebeb3624185fe298153f5927be4068187e11df6495136c7bc2217f26d58db37"
+    },
+    {
+      "url": "https://rhiplaygames.com/critter-tumble.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/critter-tumble.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "949d99d322146a4c14aa85e78b46c815aeccb726d7f56733ada16c014a499a9c"
+    },
+    {
+      "url": "https://rhiplaygames.com/about.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/about.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "b57822b361a7237fdddd9a7ada7e33be66cc8b1a73a0f205ebb3a07ab977e659"
+    },
+    {
+      "url": "https://rhiplaygames.com/trivia.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/trivia.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "b54bdf18a617edcadc3b02bac4eb0f6a8b278ad1f8905c60f8939efe8f7b1548"
+    },
+    {
+      "url": "https://rhiplaygames.com/daily-trivia.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/daily-trivia.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "73313431e318a4921e185ac615963233b1760a22d5333ab16c060d851bc99c4a"
+    },
+    {
+      "url": "https://rhiplaygames.com/science.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/science.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "3b8a7e59e6df94071129326f45a1b0fec287f66b1b61babd884c7e42129c2d63"
+    },
+    {
+      "url": "https://rhiplaygames.com/geography.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/geography.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "3004ac858c56b9b222cba2dcbf48c6afe3d5faf13e6075974dbc45e4c656e2d1"
+    },
+    {
+      "url": "https://rhiplaygames.com/history.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/history.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "9ea08912add7edded07e00a540d462edc2635608d826f9c535bcf3bc70492a5f"
+    },
+    {
+      "url": "https://rhiplaygames.com/animals.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/animals.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f7d18acc622dfe02ac80dc794c6ef4ef7dbfb86b36187b73868b077b2b489550"
+    },
+    {
+      "url": "https://rhiplaygames.com/music.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/music.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "c798e4c35f855e70158bfe38bdf697066d30ce3b9713dc54ce7339096a1e91ab"
+    },
+    {
+      "url": "https://rhiplaygames.com/film.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/film.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ce8ecc961209e98fd9f4391c4be3024111435b0cc4ddf1dadd41f9d4bd48a80b"
+    },
+    {
+      "url": "https://rhiplaygames.com/how-to-play.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/how-to-play.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7f57a371b1e5fbc059e9c404f2f39c6944a7ef49c198cb363649fc41fd7db445"
+    },
+    {
+      "url": "https://rhiplaygames.com/game-modes.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/game-modes.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7581a040b0c05088240161871015ee409f34743469c70f7090a1567ea14b6c6d"
+    },
+    {
+      "url": "https://rhiplaygames.com/faq.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/faq.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "90e0df1bd173526f2725caf9f1cd0a94ab9f7877dc462c2d6d10e014ea9152d0"
+    },
+    {
+      "url": "https://rhiplaygames.com/support.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/support.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ac986c69aaaea45a55098488e14de2d12d8842405fbfa523776b40e500e8f3d8"
+    },
+    {
+      "url": "https://rhiplaygames.com/privacy.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/privacy.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "33ef5a10a2675b1bbf3917da2efd1fdca2ebd8f527fcbbd670b1c12e3eb6f0d2"
+    },
+    {
+      "url": "https://rhiplaygames.com/terms.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/terms.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "15255e00e5e757ef36d5c7f7ba9e6363463cb23a46d1e72e414f8637d9e3320c"
+    },
+    {
+      "url": "https://rhiplaygames.com/delete-account.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/delete-account.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "691bc499abf65e1c14f1b4056111e58ddc9d13b53631becdff2a6aca031cc43f"
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7631014531679161",
+      "status": 200,
+      "final": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7631014531679161",
+      "contentType": "text/javascript; charset=UTF-8",
+      "sha256": "e93a06ec1652bc4d2037eb60f66f29837269d4bc6d101c706d78c05e33371beb",
+      "external": true
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+      "status": 200,
+      "final": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "c466bd2633304c77343db9a3f812bc74906bde0bf7df8f8c1ffe637f2b30c205",
+      "external": true
+    },
+    {
+      "url": "https://play.rhiplaygames.com/",
+      "status": 200,
+      "final": "https://play.rhiplaygames.com/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "2ab93ee0ec2a7ecbe33d97f72c94e8d1c95fa107ac8802d285cb7663530943ac",
+      "external": true
+    },
+    {
+      "url": "https://policies.google.com/technologies/partner-sites",
+      "status": 200,
+      "final": "https://policies.google.com/technologies/partner-sites",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "477cdb94351de7c39f95a3e2ced5b93d6ecd1a750a35237d2fd256a2834cccb9",
+      "external": true
+    },
+    {
+      "url": "https://rhiplaygames.com/RhiPlayLogo_GitHub.png",
+      "status": 200,
+      "final": "https://rhiplaygames.com/RhiPlayLogo_GitHub.png",
+      "contentType": "image/png",
+      "sha256": "f86e761ab8b37f8c1fbc3ca37074630bcc6b32252770f9cf237770d3d04aeedf",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/ads.txt",
+      "status": 200,
+      "final": "https://rhiplaygames.com/ads.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "sha256": "c5763f71086edaf710be64308b1c8006cb825190a56256976cf5b3ace8b9319d",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/daily-trivia.js",
+      "status": 200,
+      "final": "https://rhiplaygames.com/daily-trivia.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "sha256": "9133282a3d5a904e68238085b4d01de979a837ce4a6ce1e8d06080c76c259038",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/docs/review/adsense-remediation/QA.txt",
+      "status": 404,
+      "final": "https://rhiplaygames.com/docs/review/adsense-remediation/QA.txt",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "a5209717d04e1213c517d38211b545d82963a4880c6524eb29713b8c4972df36",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/favicon.ico",
+      "status": 200,
+      "final": "https://rhiplaygames.com/favicon.ico",
+      "contentType": "image/x-icon",
+      "sha256": "4ef9ae45c9e286b5c6e5e938d836cb0d9303804f3d02c9b5cade81de46a1d26c",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/favicon.png",
+      "status": 200,
+      "final": "https://rhiplaygames.com/favicon.png",
+      "contentType": "image/png",
+      "sha256": "4aeaf6942bbbf1e5199189283d4cec6f77f1f7e2982caccb8dbbf53a502b0319",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/firstguessRlogo.webp",
+      "status": 200,
+      "final": "https://rhiplaygames.com/firstguessRlogo.webp",
+      "contentType": "image/webp",
+      "sha256": "0a212288a26c907c8536c523639aee8e43ae61ab1953b472d45079b51d5e8944",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/google-privacy-choices.js",
+      "status": 200,
+      "final": "https://rhiplaygames.com/google-privacy-choices.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "sha256": "2114fa484e33b8be51640086ccc4a81f5fc4b160ba0a8af9647aa9d97bc1cc44",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/google.webp",
+      "status": 200,
+      "final": "https://rhiplaygames.com/google.webp",
+      "contentType": "image/webp",
+      "sha256": "c8b008b785ebdb22257cc9f4fcadd099c5e442d4638a5669ca1e983b0feb72c3",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/index.html",
+      "status": 200,
+      "final": "https://rhiplaygames.com/index.html",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/phonescreen.png",
+      "status": 200,
+      "final": "https://rhiplaygames.com/phonescreen.png",
+      "contentType": "image/png",
+      "sha256": "9e546bf649c22373ca52d81a0e060bd733126bd4e258b0d553cbab004083062c",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/production-qa-no-such-path",
+      "status": 404,
+      "final": "https://rhiplaygames.com/production-qa-no-such-path",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "a5209717d04e1213c517d38211b545d82963a4880c6524eb29713b8c4972df36",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/quiz.js",
+      "status": 200,
+      "final": "https://rhiplaygames.com/quiz.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "sha256": "a25bc6fdaccd58c8d1c9db15b0c87f946002c521cfba8ed2ff2e854606981920",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/robots.txt",
+      "status": 200,
+      "final": "https://rhiplaygames.com/robots.txt",
+      "contentType": "text/plain; charset=utf-8",
+      "sha256": "dc195adea5427920dc2c5117f771c7e4aea016ea6d0f04c13b161dde7c2b642b",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/share.js",
+      "status": 200,
+      "final": "https://rhiplaygames.com/share.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "sha256": "62b7459a5cce64d6964fae8211268fe50167ec5a7e8f86efe8db1d6f5a42b596",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/studio.css",
+      "status": 200,
+      "final": "https://rhiplaygames.com/studio.css",
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "600dac46c4d2b469f4844606bbde1e2e74da18da99aa63a9f102573c8f0b6f96",
+      "external": false
+    },
+    {
+      "url": "https://rhiplaygames.com/",
+      "status": 200,
+      "final": "https://rhiplaygames.com/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4",
+      "testUserAgent": "Googlebot"
+    },
+    {
+      "url": "https://rhiplaygames.com/",
+      "status": 200,
+      "final": "https://rhiplaygames.com/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4",
+      "testUserAgent": "Mediapartners-Google"
+    },
+    {
+      "url": "https://rhiplaygames.com/",
+      "status": 200,
+      "final": "https://rhiplaygames.com/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4",
+      "testUserAgent": "AdsBot-Google"
+    }
+  ]
+}

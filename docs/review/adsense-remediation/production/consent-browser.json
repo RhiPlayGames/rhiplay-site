@@ -1,0 +1,563 @@
+﻿[
+  {
+    "label": "site-gdpr",
+    "url": "https://rhiplaygames.com/?fc=alwaysshow&fctype=gdpr",
+    "privacy": {
+      "ping": {
+        "cmpStatus": "loaded",
+        "displayStatus": "hidden",
+        "gdprApplies": true
+      },
+      "webBridge": "function",
+      "siteLinkVisible": true,
+      "usControlNodes": 0
+    },
+    "cmpNodes": [],
+    "requests": [
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/js/adsbygoogle.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/i/ca-pub-7631014531679161",
+        "status": 200,
+        "type": "gdpr",
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      }
+    ],
+    "clicks": [],
+    "appCheck": []
+  },
+  {
+    "label": "site-us",
+    "url": "https://rhiplaygames.com/?fc=alwaysshow&fctype=ccpa",
+    "privacy": {
+      "ping": {
+        "cmpStatus": "loaded",
+        "displayStatus": "disabled",
+        "gdprApplies": false
+      },
+      "webBridge": "function",
+      "siteLinkVisible": false,
+      "usControlNodes": 1
+    },
+    "cmpNodes": [
+      "fc-ccpa-root",
+      "fc-dialog-container",
+      "fc-dialog fc-dns-dialog",
+      "fc-dns-link",
+      "fc-button-background"
+    ],
+    "requests": [
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/js/adsbygoogle.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/i/ca-pub-7631014531679161",
+        "status": 200,
+        "type": "ccpa",
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://rhiplaygames.com/"
+      }
+    ],
+    "clicks": [],
+    "appCheck": []
+  },
+  {
+    "label": "game-gdpr",
+    "url": "https://play.rhiplaygames.com/?fc=alwaysshow&fctype=gdpr",
+    "privacy": {
+      "ping": {
+        "cmpStatus": "loaded",
+        "displayStatus": "hidden",
+        "gdprApplies": true
+      },
+      "webBridge": "function",
+      "siteLinkVisible": false,
+      "usControlNodes": 0
+    },
+    "cmpNodes": [],
+    "requests": [
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/js/adsbygoogle.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/managed/js/adsense/m202612020101/show_ads_impl.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/i/ca-pub-7631014531679161",
+        "status": 200,
+        "type": "gdpr",
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      }
+    ],
+    "clicks": [],
+    "appCheck": []
+  },
+  {
+    "label": "game-us",
+    "url": "https://play.rhiplaygames.com/?fc=alwaysshow&fctype=ccpa",
+    "privacy": {
+      "ping": {
+        "cmpStatus": "loaded",
+        "displayStatus": "disabled",
+        "gdprApplies": false
+      },
+      "webBridge": "function",
+      "siteLinkVisible": false,
+      "usControlNodes": 1
+    },
+    "cmpNodes": [
+      "fc-ccpa-root",
+      "fc-dialog-container",
+      "fc-dialog fc-dns-dialog",
+      "fc-dns-link",
+      "fc-button-background"
+    ],
+    "requests": [
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/js/adsbygoogle.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/i/ca-pub-7631014531679161",
+        "status": 200,
+        "type": "ccpa",
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/js/adsbygoogle.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "pagead2.googlesyndication.com",
+        "path": "/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/i/ca-pub-7631014531679161",
+        "status": 200,
+        "type": "ccpa",
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/f/[redacted]",
+        "status": 200,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      },
+      {
+        "host": "fundingchoicesmessages.google.com",
+        "path": "/el/[redacted]",
+        "status": 204,
+        "type": null,
+        "ref": "https://play.rhiplaygames.com/"
+      }
+    ],
+    "clicks": [
+      {
+        "optOutDialogOpened": true,
+        "optOutClicked": true,
+        "afterClick": {
+          "dialogStillVisible": false
+        },
+        "gpp": {
+          "ok": true,
+          "keys": [
+            "Version",
+            "SharingNotice",
+            "SaleOptOutNotice",
+            "SharingOptOutNotice",
+            "TargetedAdvertisingOptOutNotice",
+            "SensitiveDataProcessingOptOutNotice",
+            "SensitiveDataLimitUseNotice",
+            "SaleOptOut",
+            "SharingOptOut",
+            "TargetedAdvertisingOptOut",
+            "SensitiveDataProcessing",
+            "KnownChildSensitiveDataConsents",
+            "PersonalDataConsents",
+            "MspaCoveredTransaction",
+            "MspaOptOutOptionMode",
+            "MspaServiceProviderMode"
+          ],
+          "sale": 1,
+          "share": 1,
+          "ads": 1
+        },
+        "returning": {
+          "ok": true,
+          "sale": 2,
+          "share": 2,
+          "ads": 2
+        }
+      }
+    ],
+    "appCheck": []
+  }
+]
+
