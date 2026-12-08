@@ -1,0 +1,4 @@
+﻿200 https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7631014531679161
+200 https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess
+200 https://play.rhiplaygames.com/ (retry after connection resets)
+200 https://policies.google.com/technologies/partner-sites

@@ -1,0 +1,33 @@
+/* Keep the established typography, header and buttons on white content pages. */
+.content-expansion {
+  --offwhite: #fff;
+  --charcoal: #000;
+}
+.guide-content {
+  max-width: min(calc(100% - 40px), 900px);
+}
+.guide-content figure {
+  margin: 24px 0;
+}
+.guide-content figure img {
+  display: block;
+  height: auto;
+  border-radius: 10px;
+}
+.guide-content figcaption {
+  margin-top: 8px;
+}
+.guide-index ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 12px 24px;
+  padding: 0;
+  list-style: none;
+}
+.guide-index li {
+  border-top: 1px solid #dedbd6;
+  padding: 12px 0;
+}
+.guide-index li p {
+  margin: 4px 0;
+}
