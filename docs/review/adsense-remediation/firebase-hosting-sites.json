@@ -1,0 +1,12 @@
+[
+  {
+    "name": "projects/first-guess-a18b1/sites/first-guess-a18b1",
+    "defaultUrl": "https://first-guess-a18b1.web.app",
+    "type": "DEFAULT_SITE"
+  },
+  {
+    "name": "projects/first-guess-a18b1/sites/first-guess-main-rhiplay",
+    "defaultUrl": "https://first-guess-main-rhiplay.web.app",
+    "type": "USER_SITE"
+  }
+]

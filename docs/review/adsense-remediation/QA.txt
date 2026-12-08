@@ -1,0 +1,10 @@
+RhiPlay Games AdSense remediation review
+
+54 final Chrome screenshots cover the 18 updated pages at phone, tablet and desktop sizes.
+The browser run visited 54 layouts, exercised 21 quiz sessions and checked six restarts.
+trivia-fact-check.tsv records the editorial review of 36 Daily Trivia questions and 72 category explanations.
+The review clarified Mercury's thin exosphere, the proposed cause of wombat dropping corners, and the meaning of largest for the blue whale.
+Selected external references appear in the ledger. The unchanged Critter Tumble page is outside this visual review.
+The read-only Firebase Hosting listing confirms site first-guess-main-rhiplay is distinct from first-guess-a18b1.
+The site Hosting configuration excludes this docs directory.
+No deployment or live account settings changes were made.
