@@ -17,9 +17,9 @@ Preview at http://127.0.0.1:5004/first-guess/open, or run firebase emulators:sta
 
 The emulator returned HTTP 200 and application/json for both Apple association URLs and Android Digital Asset Links. All 35 published page bodies, crawler files, consent script, /play and its client assets matched the production baseline. Scoped header rules for /open match /play. Confirm actual HTTP header delivery after the separately approved production release, because the local emulator does not consistently apply Hosting headers.
 
-Chrome passed 23 browser cases and Edge passed one. Scenarios covered simulated iOS/iPadOS/Android and social in-app browsers, store fallback and no UTM leakage, Web feature and UTM filtering, JavaScript-disabled options, Back, and blocked and unknown-device chooser behaviour. The existing site browser check passed 105 page visits and 39 quiz walkthroughs without observed ad auctions. The browser artefacts in this directory were produced against the local review candidate.
+Chrome passed 23 browser cases for /open and Edge passed one. A separate Chrome run passed all 23 acquisition-link cases. Scenarios covered simulated iOS/iPadOS/Android and social in-app browsers, store fallback and no UTM leakage, Web feature and UTM filtering, JavaScript-disabled options, Back, and blocked and unknown-device chooser behaviour. The existing site browser check passed 105 page visits and 39 quiz walkthroughs without observed ad auctions. The browser artefacts in this directory were produced against the local review candidate.
 
-Native passed 57 Flutter tests and archived Web passed 68. The tests cover all 12 mapped names, path rejection, UTM validation and initial/warm route dispatch. Both smoke tests use the previously verified startup fixture that checks pending guest startup and real Home rendering.
+Native (f1015ed) passed 57 Flutter tests and archived Web (d098cea) passed 68. Targeted Flutter analysis passed in both checkouts. The local Web bundle compiled successfully from the archived source using the existing approved asset set. No bundle was deployed. The tests cover all 12 mapped names, path rejection, UTM validation and initial/warm route dispatch. Both smoke tests use the previously verified startup fixture that checks pending guest startup and real Home rendering.
 
 ## Signing and release gates
 
