@@ -73,7 +73,7 @@ const cases=edge?[['windows-edge',null,0,tagged]]:[
    await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<650},s);
    await send('Fetch.enable',{patterns:[{urlPattern:'https://*'}]},s);
    if(opts.manual)await send('Emulation.setScriptExecutionDisabled',{value:true},s);
-   const route=base+'/play'+(opts.query||query);
+   const route=base+'/first-guess/play'+(opts.query||query);
    await send('Page.navigate',{url:route},s);
    await wait(expected&&!opts.back?2300:900);
    if(opts.manual)await send('Emulation.setScriptExecutionDisabled',{value:false},s);

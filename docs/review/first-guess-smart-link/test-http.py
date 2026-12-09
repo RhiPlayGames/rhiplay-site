@@ -15,7 +15,7 @@ site='https://rhiplaygames.com'
 report=Path(__file__).parent
 pages=[v[0].text for v in ET.parse('sitemap.xml').getroot()]
 assert len(pages)==len(set(pages))==35
-assert site+'/play' not in pages
+assert all(site+path not in pages for path in ('/play','/first-guess/play'))
 files=[(url[len(site):],url[len(site):].lstrip('/') or 'index.html') for url in pages]
 files.extend(('/'+f,f) for f in ['sitemap.xml','robots.txt','ads.txt','app-ads.txt','google-privacy-choices.js','studio.css','quiz.js','daily-trivia.js'])
 
@@ -50,9 +50,9 @@ def header(headers,key):
 with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
     baseline=list(pool.map(check,files))
 smart=[]
-for path in ['/play','/play/','/play.html','/play?utm_campaign=review']:
+for path in ['/first-guess/play','/first-guess/play/','/first-guess/play.html','/first-guess/play?utm_campaign=review']:
     status,headers,body=get(base,path)
-    assert status==200 and equal(body,Path('play.html').read_bytes()),(path,status)
+    assert status==200 and equal(body,Path('first-guess/play.html').read_bytes()),(path,status)
     config=json.loads(Path('firebase.hosting.json').read_text())
     route=urllib.parse.urlsplit(path).path
     rule=next(r for r in config['hosting']['headers'] if r['source']==route)
@@ -66,9 +66,11 @@ for path in ['/play','/play/','/play.html','/play?utm_campaign=review']:
         assert header(headers,key) in (None,value),(path,key,headers)
     assert header(headers,'Set-Cookie') is None
     assert 'noindex, follow' in body.decode('utf-8-sig')
+    assert body.count(b'https://rhiplaygames.com/first-guess/play"')==2
+    assert b'https://rhiplaygames.com/play"' not in body
     assert all(token not in body for token in [b'adsbygoogle',b'facebook.net',b'gtag',b'google-privacy-choices'])
     smart.append({'path':path,'status':status,'headers':headers,'configuredHeaders':configured})
-for path in ['/play/examples','/unrelated-smart-link-qa-404']:
+for path in ['/play','/play/','/play.html','/first-guess/play/examples','/critter-tumble/play','/unrelated-smart-link-qa-404']:
     assert get(base,path)[0]==404,path
 for path in ['/firstguessRlogo.webp','/apple.webp','/google.webp','/assets/smart-link/first-guess-feature.png',
              '/assets/smart-link/Oswald-Medium.ttf','/assets/smart-link/Inter_24pt-Medium.ttf',

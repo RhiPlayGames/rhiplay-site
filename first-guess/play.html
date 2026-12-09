@@ -8,12 +8,12 @@
   <meta name="robots" content="noindex, follow">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-  <link rel="canonical" href="https://rhiplaygames.com/play">
+  <link rel="canonical" href="https://rhiplaygames.com/first-guess/play">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RhiPlay Games">
   <meta property="og:title" content="Play First Guess">
   <meta property="og:description" content="Can you get it right first time? Play First Guess on iOS, Android or the Web.">
-  <meta property="og:url" content="https://rhiplaygames.com/play">
+  <meta property="og:url" content="https://rhiplaygames.com/first-guess/play">
   <meta property="og:image" content="https://rhiplaygames.com/assets/smart-link/first-guess-feature.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1024">
@@ -25,20 +25,20 @@
   <script src="/assets/smart-link/play.js" defer></script>
 </head>
 <body>
-  <main>
+  <main data-smart-link>
     <img class="logo" src="/firstguessRlogo.webp" width="512" height="171" alt="First Guess">
     <h1>Play First Guess</h1>
-    <p id="play-status" role="status">Choose where to play.</p>
+    <p id="play-status" data-smart-link-status role="status">Choose where to play.</p>
     <nav aria-label="First Guess play options">
       <div class="stores">
-        <a id="play-apple" href="https://apps.apple.com/app/id6820224210" rel="noreferrer">
+        <a id="play-apple" data-platform="apple" href="https://apps.apple.com/app/id6820224210" rel="noreferrer">
           <img src="/apple.webp" width="3840" height="1138" alt="Download on the App Store">
         </a>
-        <a id="play-android" href="https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess" rel="noreferrer">
+        <a id="play-android" data-platform="android" href="https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess" rel="noreferrer">
           <img src="/google.webp" width="500" height="149" alt="Get it on Google Play">
         </a>
       </div>
-      <a id="play-web" class="online" href="https://play.rhiplaygames.com/" rel="noreferrer">Play Online</a>
+      <a id="play-web" data-platform="web" class="online" href="https://play.rhiplaygames.com/" rel="noreferrer">Play Online</a>
     </nav>
     <p class="site-link"><a href="/">RhiPlay Games home</a></p>
   </main>

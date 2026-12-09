@@ -1,13 +1,20 @@
 (() => {
   'use strict';
 
-  const links = {
-    apple: document.getElementById('play-apple'),
-    android: document.getElementById('play-android'),
-    web: document.getElementById('play-web'),
-  };
-  const status = document.getElementById('play-status');
-  const attempted = 'firstGuessSmartLinkAttempted';
+  const page = document.querySelector('[data-smart-link]');
+  if (!page) {
+    return;
+  }
+
+  const links = {};
+  for (const platform of ['apple', 'android', 'web']) {
+    const link = page.querySelector('a[data-platform="' + platform + '"]');
+    if (link?.protocol === 'https:') {
+      links[platform] = link;
+    }
+  }
+  const status = page.querySelector('[data-smart-link-status]');
+  const attempted = 'rhiPlaySmartLinkAttempted';
   const campaignKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
 
   function destination(device) {
@@ -40,19 +47,21 @@
   }
 
   // Campaign hints are only forwarded to our game origin. The store links stay fixed.
-  const incoming = new URLSearchParams(window.location.search);
-  const web = new URL(links.web.href);
-  for (const key of campaignKeys) {
-    const values = incoming.getAll(key);
-    if (values.length === 1 && /^[a-z0-9][a-z0-9_-]{0,63}$/i.test(values[0])) {
-      web.searchParams.set(key, values[0]);
+  if (links.web) {
+    const incoming = new URLSearchParams(window.location.search);
+    const web = new URL(links.web.href);
+    for (const key of campaignKeys) {
+      const values = incoming.getAll(key);
+      if (values.length === 1 && /^[a-z0-9][a-z0-9_-]{0,63}$/i.test(values[0])) {
+        web.searchParams.set(key, values[0]);
+      }
     }
+    links.web.href = web.href;
   }
-  links.web.href = web.href;
 
   const target = destination(window.navigator);
   const navigation = window.performance?.getEntriesByType?.('navigation')[0];
-  if (!target || window.history.state?.[attempted] || navigation?.type === 'back_forward') {
+  if (!links[target] || !status || window.history.state?.[attempted] || navigation?.type === 'back_forward') {
     return;
   }
 
@@ -63,9 +72,9 @@
     return;
   }
 
-  const targets = { apple: 'the App Store', android: 'Google Play', web: 'First Guess online' };
-  const fallback = 'If the game didn’t open, choose an option below.';
-  status.textContent = 'Opening ' + targets[target] + '…';
+  const targets = { apple: 'the App Store', android: 'Google Play', web: 'the Web game' };
+  const fallback = 'If the game did not open, choose an option below.';
+  status.textContent = 'Opening ' + targets[target] + '...';
   const timer = window.setTimeout(() => {
     window.setTimeout(() => { status.textContent = fallback; }, 1400);
     try {

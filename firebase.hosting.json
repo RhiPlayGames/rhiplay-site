@@ -12,17 +12,17 @@
     ],
     "rewrites": [
       {
-        "source": "/play",
-        "destination": "/play.html"
+        "source": "/first-guess/play",
+        "destination": "/first-guess/play.html"
       },
       {
-        "source": "/play/",
-        "destination": "/play.html"
+        "source": "/first-guess/play/",
+        "destination": "/first-guess/play.html"
       }
     ],
     "headers": [
       {
-        "source": "/play",
+        "source": "/first-guess/play",
         "headers": [
           {
             "key": "X-Robots-Tag",
@@ -43,7 +43,7 @@
         ]
       },
       {
-        "source": "/play/",
+        "source": "/first-guess/play/",
         "headers": [
           {
             "key": "X-Robots-Tag",
@@ -64,7 +64,7 @@
         ]
       },
       {
-        "source": "/play.html",
+        "source": "/first-guess/play.html",
         "headers": [
           {
             "key": "X-Robots-Tag",

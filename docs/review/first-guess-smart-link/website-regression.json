@@ -1174,7 +1174,7 @@
     "ads": [
       "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
       "pagead2.googlesyndication.com/getconfig/abg_config",
-      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612030101/show_ads_impl.js"
+      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612040101/show_ads_impl.js"
     ],
     "exceptions": [],
     "adAuctions": 0
@@ -1875,7 +1875,7 @@
     "ads": [
       "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
       "pagead2.googlesyndication.com/getconfig/abg_config",
-      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612080101/show_ads_impl.js"
+      "pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612070101/show_ads_impl.js"
     ],
     "exceptions": [],
     "adAuctions": 0
