@@ -1,0 +1,690 @@
+{
+  "existingPages": 35,
+  "baselineChecks": [
+    {
+      "path": "/",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "367ec5e7758f309bf65878265129db8d6cffbc6e77ad675772683dd2a679a4c4"
+        }
+      }
+    },
+    {
+      "path": "/first-guess.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "bebeb3624185fe298153f5927be4068187e11df6495136c7bc2217f26d58db37"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "bebeb3624185fe298153f5927be4068187e11df6495136c7bc2217f26d58db37"
+        }
+      }
+    },
+    {
+      "path": "/critter-tumble.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "949d99d322146a4c14aa85e78b46c815aeccb726d7f56733ada16c014a499a9c"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "949d99d322146a4c14aa85e78b46c815aeccb726d7f56733ada16c014a499a9c"
+        }
+      }
+    },
+    {
+      "path": "/about.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "b57822b361a7237fdddd9a7ada7e33be66cc8b1a73a0f205ebb3a07ab977e659"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "b57822b361a7237fdddd9a7ada7e33be66cc8b1a73a0f205ebb3a07ab977e659"
+        }
+      }
+    },
+    {
+      "path": "/trivia.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "aa3492ab04012f031dc1ef93541781b95c101c7861a6e9fb7fe9aafabfb7b815"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "aa3492ab04012f031dc1ef93541781b95c101c7861a6e9fb7fe9aafabfb7b815"
+        }
+      }
+    },
+    {
+      "path": "/daily-trivia.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "73313431e318a4921e185ac615963233b1760a22d5333ab16c060d851bc99c4a"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "73313431e318a4921e185ac615963233b1760a22d5333ab16c060d851bc99c4a"
+        }
+      }
+    },
+    {
+      "path": "/science.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "3b8a7e59e6df94071129326f45a1b0fec287f66b1b61babd884c7e42129c2d63"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "3b8a7e59e6df94071129326f45a1b0fec287f66b1b61babd884c7e42129c2d63"
+        }
+      }
+    },
+    {
+      "path": "/geography.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "3004ac858c56b9b222cba2dcbf48c6afe3d5faf13e6075974dbc45e4c656e2d1"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "3004ac858c56b9b222cba2dcbf48c6afe3d5faf13e6075974dbc45e4c656e2d1"
+        }
+      }
+    },
+    {
+      "path": "/history.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "9ea08912add7edded07e00a540d462edc2635608d826f9c535bcf3bc70492a5f"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "9ea08912add7edded07e00a540d462edc2635608d826f9c535bcf3bc70492a5f"
+        }
+      }
+    },
+    {
+      "path": "/animals.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "f7d18acc622dfe02ac80dc794c6ef4ef7dbfb86b36187b73868b077b2b489550"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "f7d18acc622dfe02ac80dc794c6ef4ef7dbfb86b36187b73868b077b2b489550"
+        }
+      }
+    },
+    {
+      "path": "/music.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "c798e4c35f855e70158bfe38bdf697066d30ce3b9713dc54ce7339096a1e91ab"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "c798e4c35f855e70158bfe38bdf697066d30ce3b9713dc54ce7339096a1e91ab"
+        }
+      }
+    },
+    {
+      "path": "/film.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "ce8ecc961209e98fd9f4391c4be3024111435b0cc4ddf1dadd41f9d4bd48a80b"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "ce8ecc961209e98fd9f4391c4be3024111435b0cc4ddf1dadd41f9d4bd48a80b"
+        }
+      }
+    },
+    {
+      "path": "/how-to-play.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "7f57a371b1e5fbc059e9c404f2f39c6944a7ef49c198cb363649fc41fd7db445"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "7f57a371b1e5fbc059e9c404f2f39c6944a7ef49c198cb363649fc41fd7db445"
+        }
+      }
+    },
+    {
+      "path": "/game-modes.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "cf4dc4eafc70405f5bc5a6a9597248545191812c2f15da60acf01302f1a39023"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "cf4dc4eafc70405f5bc5a6a9597248545191812c2f15da60acf01302f1a39023"
+        }
+      }
+    },
+    {
+      "path": "/faq.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "90e0df1bd173526f2725caf9f1cd0a94ab9f7877dc462c2d6d10e014ea9152d0"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "90e0df1bd173526f2725caf9f1cd0a94ab9f7877dc462c2d6d10e014ea9152d0"
+        }
+      }
+    },
+    {
+      "path": "/support.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "ac986c69aaaea45a55098488e14de2d12d8842405fbfa523776b40e500e8f3d8"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "ac986c69aaaea45a55098488e14de2d12d8842405fbfa523776b40e500e8f3d8"
+        }
+      }
+    },
+    {
+      "path": "/privacy.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "33ef5a10a2675b1bbf3917da2efd1fdca2ebd8f527fcbbd670b1c12e3eb6f0d2"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "33ef5a10a2675b1bbf3917da2efd1fdca2ebd8f527fcbbd670b1c12e3eb6f0d2"
+        }
+      }
+    },
+    {
+      "path": "/terms.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "15255e00e5e757ef36d5c7f7ba9e6363463cb23a46d1e72e414f8637d9e3320c"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "15255e00e5e757ef36d5c7f7ba9e6363463cb23a46d1e72e414f8637d9e3320c"
+        }
+      }
+    },
+    {
+      "path": "/delete-account.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "691bc499abf65e1c14f1b4056111e58ddc9d13b53631becdff2a6aca031cc43f"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "691bc499abf65e1c14f1b4056111e58ddc9d13b53631becdff2a6aca031cc43f"
+        }
+      }
+    },
+    {
+      "path": "/guide-classic-first-guess.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "108927d124b0f878dd9321e01a3e2372dbcff7f69c8c442761da5f61d4e56220"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "108927d124b0f878dd9321e01a3e2372dbcff7f69c8c442761da5f61d4e56220"
+        }
+      }
+    },
+    {
+      "path": "/guide-first-date.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "11eaa692729421d3cd888098020e8f1c90054449ee2d4a7be55e26a49c335736"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "11eaa692729421d3cd888098020e8f1c90054449ee2d4a7be55e26a49c335736"
+        }
+      }
+    },
+    {
+      "path": "/guide-first-match.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "c465170dba66aa663b2a2919c436f8ee8e59cf1ed3419b1e4120491b2fbdaa0d"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "c465170dba66aa663b2a2919c436f8ee8e59cf1ed3419b1e4120491b2fbdaa0d"
+        }
+      }
+    },
+    {
+      "path": "/guide-first-order.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "5032cb1bba7b06dd225d7eb7e627375901ba389dd9c961a8599d5c48ffa986cc"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "5032cb1bba7b06dd225d7eb7e627375901ba389dd9c961a8599d5c48ffa986cc"
+        }
+      }
+    },
+    {
+      "path": "/guide-first-pick.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "351b0c468c73c19969d031647bbe0601e822388821b2fe5dd6033e3cfb6df097"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "351b0c468c73c19969d031647bbe0601e822388821b2fe5dd6033e3cfb6df097"
+        }
+      }
+    },
+    {
+      "path": "/guide-first-word.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "2e5c86df906dd596110312172f50111052b3a82717997f39673eda1163136484"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "2e5c86df906dd596110312172f50111052b3a82717997f39673eda1163136484"
+        }
+      }
+    },
+    {
+      "path": "/guide-daily-flash-5.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "b60b715b8d2ad348fd7b885c95d8744e8aaee64b45c5fc2ac058c6119aeedbf9"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "b60b715b8d2ad348fd7b885c95d8744e8aaee64b45c5fc2ac058c6119aeedbf9"
+        }
+      }
+    },
+    {
+      "path": "/guide-case-files.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "6e4fa63a3c3620475a59a78c67b256d8b3a1e282de7b071b2548015735b7d317"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "6e4fa63a3c3620475a59a78c67b256d8b3a1e282de7b071b2548015735b7d317"
+        }
+      }
+    },
+    {
+      "path": "/guide-scoring-xp-streaks.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "3cb656547c30d61c18fd03951c3a10c41cff17551c591d41ebeedaff16534355"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "3cb656547c30d61c18fd03951c3a10c41cff17551c591d41ebeedaff16534355"
+        }
+      }
+    },
+    {
+      "path": "/guide-leaderboards-private-leagues.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "f64bf4170fe5e8958f641e4b72093c509749a1af5b901539e4bec13bcaa2244f"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "f64bf4170fe5e8958f641e4b72093c509749a1af5b901539e4bec13bcaa2244f"
+        }
+      }
+    },
+    {
+      "path": "/sports.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "bcd83c44ee9df08643581a30cd6019a6fbd653f7952d51b794e318d3ab0cb9b9"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "bcd83c44ee9df08643581a30cd6019a6fbd653f7952d51b794e318d3ab0cb9b9"
+        }
+      }
+    },
+    {
+      "path": "/food-and-drink.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "de74cc8ea1b5267b3b72c3e40c137a95fc752f358a536911aaa7b8076ad120f3"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "de74cc8ea1b5267b3b72c3e40c137a95fc752f358a536911aaa7b8076ad120f3"
+        }
+      }
+    },
+    {
+      "path": "/general-knowledge.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "fb142e2499e56bee1ef4ff88b7e046fc71e6185aea1f0b301b4e6c86a3f53b42"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "fb142e2499e56bee1ef4ff88b7e046fc71e6185aea1f0b301b4e6c86a3f53b42"
+        }
+      }
+    },
+    {
+      "path": "/books-and-literature.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "d47f9116e60d691627ba89cdf85d291a59f32cd65a090b5aa5ddb5a709cf94d3"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "d47f9116e60d691627ba89cdf85d291a59f32cd65a090b5aa5ddb5a709cf94d3"
+        }
+      }
+    },
+    {
+      "path": "/art-and-culture.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "0ca8dc275b56cbf804c4eb6abbeb2486f637872f8d8e51f298b4abb09e92780d"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "0ca8dc275b56cbf804c4eb6abbeb2486f637872f8d8e51f298b4abb09e92780d"
+        }
+      }
+    },
+    {
+      "path": "/technology-and-inventions.html",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "08c68568c94be89149d1c3040b27f44ff572d6aa20aecaaad8fa9b099eecaae3"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "08c68568c94be89149d1c3040b27f44ff572d6aa20aecaaad8fa9b099eecaae3"
+        }
+      }
+    },
+    {
+      "path": "/sitemap.xml",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "cfcd4dbdcb08f6c4ad83b62e92d8964cd14acc42a05ff98dc0c6bb1d09d1764f"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "cfcd4dbdcb08f6c4ad83b62e92d8964cd14acc42a05ff98dc0c6bb1d09d1764f"
+        }
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "dc195adea5427920dc2c5117f771c7e4aea016ea6d0f04c13b161dde7c2b642b"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "dc195adea5427920dc2c5117f771c7e4aea016ea6d0f04c13b161dde7c2b642b"
+        }
+      }
+    },
+    {
+      "path": "/ads.txt",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "c5763f71086edaf710be64308b1c8006cb825190a56256976cf5b3ace8b9319d"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "c5763f71086edaf710be64308b1c8006cb825190a56256976cf5b3ace8b9319d"
+        }
+      }
+    },
+    {
+      "path": "/app-ads.txt",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "c5763f71086edaf710be64308b1c8006cb825190a56256976cf5b3ace8b9319d"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "c5763f71086edaf710be64308b1c8006cb825190a56256976cf5b3ace8b9319d"
+        }
+      }
+    },
+    {
+      "path": "/google-privacy-choices.js",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "2114fa484e33b8be51640086ccc4a81f5fc4b160ba0a8af9647aa9d97bc1cc44"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "2114fa484e33b8be51640086ccc4a81f5fc4b160ba0a8af9647aa9d97bc1cc44"
+        }
+      }
+    },
+    {
+      "path": "/studio.css",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "600dac46c4d2b469f4844606bbde1e2e74da18da99aa63a9f102573c8f0b6f96"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "600dac46c4d2b469f4844606bbde1e2e74da18da99aa63a9f102573c8f0b6f96"
+        }
+      }
+    },
+    {
+      "path": "/quiz.js",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "ce7b46e069fbbd528cc024ebdcd11da452b9584ed48c0d7568975721c31c0f19"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "ce7b46e069fbbd528cc024ebdcd11da452b9584ed48c0d7568975721c31c0f19"
+        }
+      }
+    },
+    {
+      "path": "/daily-trivia.js",
+      "responses": {
+        "http://127.0.0.1:5002": {
+          "status": 200,
+          "sha256": "9133282a3d5a904e68238085b4d01de979a837ce4a6ce1e8d06080c76c259038"
+        },
+        "https://rhiplaygames.com": {
+          "status": 200,
+          "sha256": "9133282a3d5a904e68238085b4d01de979a837ce4a6ce1e8d06080c76c259038"
+        }
+      }
+    }
+  ],
+  "smartLink": [
+    {
+      "path": "/play",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "2611",
+        "ETag": "ac0259097ad2c8d8774a9e90ff53dae6",
+        "Last-Modified": "Wed, 09 Dec 2026 12:11:53 GMT",
+        "Vary": "Accept-Encoding",
+        "Date": "Wed, 09 Dec 2026 12:15:22 GMT",
+        "Connection": "close"
+      },
+      "configuredHeaders": {
+        "X-Robots-Tag": "noindex, follow",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store",
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+      }
+    },
+    {
+      "path": "/play/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "2611",
+        "ETag": "ac0259097ad2c8d8774a9e90ff53dae6",
+        "Last-Modified": "Wed, 09 Dec 2026 12:11:53 GMT",
+        "Vary": "Accept-Encoding",
+        "Date": "Wed, 09 Dec 2026 12:15:22 GMT",
+        "Connection": "close"
+      },
+      "configuredHeaders": {
+        "X-Robots-Tag": "noindex, follow",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store",
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+      }
+    },
+    {
+      "path": "/play.html",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "2611",
+        "ETag": "ac0259097ad2c8d8774a9e90ff53dae6",
+        "Last-Modified": "Wed, 09 Dec 2026 12:11:53 GMT",
+        "Vary": "Accept-Encoding",
+        "Date": "Wed, 09 Dec 2026 12:15:22 GMT",
+        "Connection": "close"
+      },
+      "configuredHeaders": {
+        "X-Robots-Tag": "noindex, follow",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store",
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+      }
+    },
+    {
+      "path": "/play?utm_campaign=review",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "2611",
+        "ETag": "ac0259097ad2c8d8774a9e90ff53dae6",
+        "Last-Modified": "Wed, 09 Dec 2026 12:11:53 GMT",
+        "Vary": "Accept-Encoding",
+        "Date": "Wed, 09 Dec 2026 12:15:22 GMT",
+        "Connection": "close"
+      },
+      "configuredHeaders": {
+        "X-Robots-Tag": "noindex, follow",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store",
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+      }
+    },
+    {
+      "path": "/firstguessRlogo.webp",
+      "status": 200,
+      "bytes": 38388,
+      "type": "image/webp"
+    },
+    {
+      "path": "/apple.webp",
+      "status": 200,
+      "bytes": 48128,
+      "type": "image/webp"
+    },
+    {
+      "path": "/google.webp",
+      "status": 200,
+      "bytes": 6904,
+      "type": "image/webp"
+    },
+    {
+      "path": "/assets/smart-link/first-guess-feature.png",
+      "status": 200,
+      "bytes": 995973,
+      "type": "image/png"
+    },
+    {
+      "path": "/assets/smart-link/Oswald-Medium.ttf",
+      "status": 200,
+      "bytes": 87592,
+      "type": "font/ttf"
+    },
+    {
+      "path": "/assets/smart-link/Inter_24pt-Medium.ttf",
+      "status": 200,
+      "bytes": 342936,
+      "type": "font/ttf"
+    },
+    {
+      "path": "/assets/smart-link/play.css",
+      "status": 200,
+      "bytes": 1993,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "/assets/smart-link/play.js",
+      "status": 200,
+      "bytes": 3343,
+      "type": "application/javascript; charset=utf-8"
+    }
+  ]
+}

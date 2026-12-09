@@ -1,0 +1,20 @@
+[
+  {
+    "destination": "iPhone and iPad",
+    "requested": "https://apps.apple.com/app/id6820224210",
+    "final": "https://apps.apple.com/us/app/first-guess/id6820224210",
+    "status": 200
+  },
+  {
+    "destination": "Android",
+    "requested": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "final": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "status": 200
+  },
+  {
+    "destination": "Web",
+    "requested": "https://play.rhiplaygames.com/",
+    "final": "https://play.rhiplaygames.com/",
+    "status": 200
+  }
+]
