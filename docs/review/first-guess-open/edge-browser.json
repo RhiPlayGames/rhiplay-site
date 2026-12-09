@@ -1,0 +1,35 @@
+[
+  {
+    "name": "windows-edge",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  }
+]

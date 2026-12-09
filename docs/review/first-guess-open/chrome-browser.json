@@ -1,0 +1,746 @@
+[
+  {
+    "name": "iphone-safari",
+    "viewport": [
+      390,
+      844
+    ],
+    "automatic": "https://apps.apple.com/app/id6820224210",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "ipad-safari",
+    "viewport": [
+      820,
+      1180
+    ],
+    "automatic": "https://apps.apple.com/app/id6820224210",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "ipad-desktop",
+    "viewport": [
+      820,
+      1180
+    ],
+    "automatic": "https://apps.apple.com/app/id6820224210",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "mac-safari",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "android-phone",
+    "viewport": [
+      393,
+      851
+    ],
+    "automatic": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "android-tablet",
+    "viewport": [
+      800,
+      1100
+    ],
+    "automatic": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "android-desktop-hint",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "facebook-ios",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://apps.apple.com/app/id6820224210",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "instagram-ios",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://apps.apple.com/app/id6820224210",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "facebook-android",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "instagram-android",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "windows-chrome",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "linux-chrome",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "unknown-device",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": null,
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "ambiguous-desktop-tablet",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": null,
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "share-crawler",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": null,
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "back-navigation",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": true,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "Choose where to play.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "legacy-back-navigation",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": true,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "legacy-blocked",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=daily-flash-5&utm_source=facebook&utm_medium=paid_social&utm_campaign=first_guess&utm_content=hero-2"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "no-js-apple",
+    "viewport": [
+      390,
+      844
+    ],
+    "automatic": null,
+    "manual": "https://apps.apple.com/app/id6820224210",
+    "javascriptDisabledDuringLoad": true,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "no-js-google",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": null,
+    "manual": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+    "javascriptDisabledDuringLoad": true,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "no-js-web",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": null,
+    "manual": "https://play.rhiplaygames.com/",
+    "javascriptDisabledDuringLoad": true,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "Choose where to play or get the app.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "invalid-and-repeat-campaign",
+    "viewport": [
+      1440,
+      930
+    ],
+    "automatic": "https://play.rhiplaygames.com/?feature=home&utm_medium=social",
+    "manual": null,
+    "javascriptDisabledDuringLoad": false,
+    "backChecked": false,
+    "attempts": [
+      {
+        "url": "https://play.rhiplaygames.com/?feature=home&utm_medium=social",
+        "referrer": ""
+      }
+    ],
+    "layout": {
+      "status": "If the game did not open, choose an option below.",
+      "links": [
+        "https://apps.apple.com/app/id6820224210",
+        "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "https://play.rhiplaygames.com/?feature=home&utm_medium=social"
+      ],
+      "fit": true,
+      "images": true,
+      "fonts": true,
+      "cookies": "",
+      "storage": [
+        0,
+        0
+      ]
+    }
+  }
+]
