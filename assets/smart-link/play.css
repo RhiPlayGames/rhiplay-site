@@ -107,3 +107,5 @@ a:focus-visible {
   outline: 3px solid #fff8f0;
   outline-offset: 4px;
 }
+
+.smart-link-pending [data-smart-link] { visibility: hidden; }

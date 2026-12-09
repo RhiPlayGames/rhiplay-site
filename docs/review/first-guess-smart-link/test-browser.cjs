@@ -1,6 +1,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),{spawn}=require('node:child_process');
 const base=process.argv[2]||'http://127.0.0.1:5000',edge=process.argv.includes('--edge');
+const output=process.env.SMART_LINK_QA_OUTPUT||__dirname;
 const exe=edge?'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe':'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'smart-link-'));
 const browser=spawn(exe,['--headless=new','--no-first-run','--disable-background-timer-throttling','--disable-renderer-backgrounding','--remote-debugging-port=0','--user-data-dir='+temp,'about:blank'],{windowsHide:true,stdio:'ignore'});
@@ -26,7 +27,7 @@ const cases=edge?[['windows-edge',null,0,tagged]]:[
  ['windows-chrome',null,0,tagged],['linux-chrome',linux,0,tagged],
  ['unknown-device','Example Handheld/1.0',2,null],['ambiguous-desktop-tablet',linux,5,null],
  ['share-crawler','facebookexternalhit/1.1',0,null],
- ['back-navigation',null,0,tagged,null,{back:true}],
+ ['back-navigation',null,0,tagged,null,{back:true}],['legacy-back-navigation',null,0,tagged,null,{back:true,legacy:true}],['legacy-blocked',null,0,tagged,null,{legacy:true}],
  ['no-js-apple',null,0,null,[390,844],{manual:['play-apple',apple]}],
  ['no-js-google',null,0,null,null,{manual:['play-android',google]}],
  ['no-js-web',null,0,null,null,{manual:['play-web',web]}],
@@ -69,6 +70,7 @@ const cases=edge?[['windows-edge',null,0,tagged]]:[
     const source='Object.defineProperty(navigator,"maxTouchPoints",{value:'+touch+'});Object.defineProperty(navigator,"userAgentData",{value:'+JSON.stringify(opts.hint?{platform:opts.hint}:null)+'});';
     await send('Page.addScriptToEvaluateOnNewDocument',{source},s);
    }
+   if(opts.legacy) await send('Page.addScriptToEvaluateOnNewDocument',{source:'Object.defineProperty(window,"navigation",{value:undefined});'},s);
    const [width,height]=view||[1440,930];
    await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<650},s);
    await send('Fetch.enable',{patterns:[{urlPattern:'https://*'}]},s);
@@ -81,25 +83,33 @@ const cases=edge?[['windows-edge',null,0,tagged]]:[
     assert(!r.exceptionDetails,r.exceptionDetails?.text);return r.result.value;};
    if(opts.back){
     assert.equal(await evalJS('document.title'),'QA destination');
-    await evalJS('history.back(); true');await wait(2400);
+    const {entries,currentIndex}=await send('Page.getNavigationHistory',{},s);
+    assert.equal(entries[currentIndex-1]?.url,route,'Chooser must remain in browser history');
+    await send('Page.navigateToHistoryEntry',{entryId:entries[currentIndex-1].id},s);
+    await wait(2400);
    }
    assert.equal(await evalJS('location.href'),route);
+   if(opts.legacy&&!opts.back){
+    const {entries,currentIndex}=await send('Page.getNavigationHistory',{},s);
+    assert.notEqual(entries[currentIndex-1]?.url,route,'Blocked legacy navigation must restore the original chooser entry');
+   }
    assert.deepEqual(state.attempts.map(a=>a.url),expected?[expected]:[],name);
    if(expected&&!opts.back) {
     for(let i=0;i<25;i++){
-     if((await evalJS('document.querySelector("#play-status").textContent')).includes("open, choose"))break;
+     if((await evalJS('document.querySelector("#play-status")?.textContent || ""')).includes("open, choose"))break;
      await wait(150);
     }
    }
+   await evalJS('Promise.all([document.fonts.ready, ...[...document.images].map(img => img.decode().catch(() => null))]).then(() => true)');
    const layout=await evalJS('({status:document.querySelector("#play-status").textContent,links:[...document.querySelectorAll("nav a")].map(a=>a.href),fit:innerWidth>=document.documentElement.scrollWidth,images:[...document.images].every(i=>i.complete&&i.naturalWidth>0),fonts:document.fonts.check("500 16px Inter")&&document.fonts.check("500 24px Oswald"),cookies:document.cookie,storage:[localStorage.length,sessionStorage.length]})');
    assert.deepEqual(layout.links,[apple,google,opts.manual?web:opts.query?expected:tagged],name);
-   assert(layout.fit&&layout.images&&layout.fonts,name);
+   assert(layout.fit&&layout.images&&layout.fonts,JSON.stringify({name,layout}));
    assert.equal(layout.cookies,'');assert.deepEqual(layout.storage,[0,0]);
    if(expected&&!opts.back)assert.match(layout.status,/open, choose/,name);
    if(!expected)assert.equal(layout.status,'Choose where to play.');
    if(['iphone-safari','ipad-desktop','windows-chrome','no-js-apple'].includes(name)){
     const image=await send('Page.captureScreenshot',{format:'png'},s);
-    fs.writeFileSync(path.join(__dirname,name+'.png'),Buffer.from(image.data,'base64'));
+    fs.writeFileSync(path.join(output,name+'.png'),Buffer.from(image.data,'base64'));
    }
    if(opts.manual){
     const location=await evalJS('(() => {const r=document.getElementById('+JSON.stringify(opts.manual[0])+').getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()');
@@ -112,12 +122,12 @@ const cases=edge?[['windows-edge',null,0,tagged]]:[
    assert.deepEqual(state.errors,[]);
    return {name,viewport:[width,height],automatic:expected,manual:opts.manual?.[1]||null,
     javascriptDisabledDuringLoad:!!opts.manual,backChecked:!!opts.back,attempts:state.attempts,layout};
-  }finally{states.delete(s);await send('Target.disposeBrowserContext',{browserContextId});}
+  }catch(error){throw Error(name+": "+(error.stack||error.message));}finally{states.delete(s);await send('Target.disposeBrowserContext',{browserContextId});}
  }
  try{
   const results=[];
   for(let i=0;i<cases.length;i+=4)results.push(...await Promise.all(cases.slice(i,i+4).map(test)));
-  fs.writeFileSync(path.join(__dirname,edge?'edge-browser.json':'chrome-browser.json'),JSON.stringify(results,null,2)+'\n');
+  fs.writeFileSync(path.join(output,edge?'edge-browser.json':'chrome-browser.json'),JSON.stringify(results,null,2)+'\n');
   console.log(results.length+' browser cases passed.');
  }finally{ws.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>{browser.kill();setTimeout(()=>{try{fs.rmSync(temp,{recursive:true,force:true})}catch{}},900);});

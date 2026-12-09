@@ -1,20 +1,9 @@
 (() => {
   'use strict';
 
-  const page = document.querySelector('[data-smart-link]');
-  if (!page) {
-    return;
-  }
-
-  const links = {};
-  for (const platform of ['apple', 'android', 'web']) {
-    const link = page.querySelector('a[data-platform="' + platform + '"]');
-    if (link?.protocol === 'https:') {
-      links[platform] = link;
-    }
-  }
-  const status = page.querySelector('[data-smart-link-status]');
+  const destinations = document.currentScript.dataset;
   const attempted = 'rhiPlaySmartLinkAttempted';
+  const pending = 'smart-link-pending';
   const campaignKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
 
   function destination(device) {
@@ -46,50 +35,87 @@
     return desktopBrowser && desktopOS ? 'web' : null;
   }
 
-  // Campaign hints are only forwarded to our game origin. The store links stay fixed.
-  if (links.web) {
+  function httpsDestination(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' ? url : null;
+    } catch {
+      return null;
+    }
+  }
+
+  // Only the configured web destination receives campaign slugs.
+  const web = httpsDestination(destinations.web);
+  if (web) {
     const incoming = new URLSearchParams(window.location.search);
-    const web = new URL(links.web.href);
     for (const key of campaignKeys) {
       const values = incoming.getAll(key);
       if (values.length === 1 && /^[a-z0-9][a-z0-9_-]{0,63}$/i.test(values[0])) {
         web.searchParams.set(key, values[0]);
       }
     }
-    links.web.href = web.href;
+    document.addEventListener('DOMContentLoaded', () => {
+      const link = document.querySelector('[data-smart-link] a[data-platform="web"]');
+      if (link) link.href = web.href;
+    }, { once: true });
   }
 
-  const target = destination(window.navigator);
+  const platform = destination(window.navigator);
+  const target = platform === 'web' ? web : httpsDestination(destinations[platform]);
   const navigation = window.performance?.getEntriesByType?.('navigation')[0];
-  if (!links[target] || !status || window.history.state?.[attempted] || navigation?.type === 'back_forward') {
+  if (!target || window.history.state?.[attempted] || navigation?.type === 'back_forward') {
     return;
   }
 
-  // A single attempt per history entry leaves a usable page when visitors return.
   try {
     window.history.replaceState({ ...window.history.state, [attempted]: true }, '');
   } catch {
     return;
   }
 
-  const targets = { apple: 'the App Store', android: 'Google Play', web: 'the Web game' };
-  const fallback = 'If the game did not open, choose an option below.';
-  status.textContent = 'Opening ' + targets[target] + '...';
-  const timer = window.setTimeout(() => {
-    window.setTimeout(() => { status.textContent = fallback; }, 1400);
+  document.documentElement.classList.add(pending);
+  // The chooser must exist if a blocked navigation leaves this document in place.
+  document.addEventListener('DOMContentLoaded', () => {
+    function reveal(message) {
+      document.documentElement.classList.remove(pending);
+      const status = document.querySelector('[data-smart-link-status]');
+      if (status) status.textContent = message;
+    }
+
+    let legacyEntry = false;
+    function blocked() {
+      if (legacyEntry) {
+        // Restore the original chooser entry if the replacement never committed.
+        window.history.back();
+      }
+      reveal('If the game did not open, choose an option below.');
+    }
+    const fallback = window.setTimeout(blocked, 1400);
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) {
+        window.clearTimeout(fallback);
+        reveal('Choose where to play.');
+      }
+    });
+    function onFailure() {
+      window.clearTimeout(fallback);
+      blocked();
+    }
     try {
-      window.location.assign(links[target].href);
+      if (window.navigation?.navigate) {
+        // Keep the chooser in history while its assets are loading.
+        const { committed, finished } = window.navigation.navigate(target.href, { history: 'push' });
+        committed.catch(onFailure);
+        finished.catch(onFailure);
+      } else {
+        // Older browsers may replace the entry for a navigation started before load.
+        window.history.pushState(window.history.state, '');
+        legacyEntry = true;
+        window.location.replace(target.href);
+      }
     } catch {
-      status.textContent = fallback;
+      onFailure();
     }
-  }, 350);
-  for (const link of Object.values(links)) {
-    link.addEventListener('click', () => window.clearTimeout(timer));
-  }
-  window.addEventListener('pageshow', event => {
-    if (event.persisted) {
-      window.clearTimeout(timer);
-      status.textContent = 'Choose where to play.';
-    }
-  });
+
+  }, { once: true });
 })();

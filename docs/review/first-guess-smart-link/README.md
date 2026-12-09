@@ -39,7 +39,7 @@ Use campaign slugs in `utm_source`, `utm_medium`, `utm_campaign` and `utm_conten
 
 ## Reuse for another game
 
-Add a separate title page and exact Hosting routes and headers. Reuse the shared `/assets/smart-link/play.js` and `play.css`. Put `data-smart-link` on the title page container, `data-smart-link-status` on its status message and `data-platform="apple"`, `"android"` or `"web"` on each trusted, absolute HTTPS destination link. The shared script reads those links from the page. Each title supplies its own canonical URL, metadata, artwork and destinations. A platform without a link stays on the chooser.
+Add a separate title page and exact Hosting routes and headers. Reuse the shared `/assets/smart-link/play.js` and `play.css`. Put `data-smart-link` on the title page container, `data-smart-link-status` on its status message and `data-platform="apple"`, `"android"` or `"web"` on each trusted, absolute HTTPS destination link. Load the shared script synchronously in the head after the CSP and before stylesheets. Declare the same destinations on its script tag as data-apple, data-android and data-web. Keep those values identical to the fallback links. The head declarations allow device detection to run before the chooser is parsed. Each title supplies its own canonical URL, metadata, artwork and destinations. A platform without a link stays on the chooser.
 
 The shared script passed a separate reuse test with another title?s links, a missing platform and a rejected HTTP destination. [Reuse test](test-reuse.cjs)
 
