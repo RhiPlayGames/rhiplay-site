@@ -1,0 +1,238 @@
+[
+  {
+    "name": "small-phone",
+    "width": 320,
+    "height": 760,
+    "overflow": false,
+    "links": [
+      {
+        "url": "https://play.rhiplaygames.com/",
+        "label": "Play First Guess",
+        "box": {
+          "x": 12.796875,
+          "y": 327.203125,
+          "width": 294.390625,
+          "height": 50
+        },
+        "image": null
+      },
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "label": "",
+        "box": {
+          "x": 12.796875,
+          "y": 389.203125,
+          "width": 140.921875,
+          "height": 44
+        },
+        "image": {
+          "alt": "Download on the App Store",
+          "loaded": 3840,
+          "box": {
+            "x": 12.796875,
+            "y": 390.3125,
+            "width": 140.921875,
+            "height": 41.765625
+          }
+        }
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "label": "",
+        "box": {
+          "x": 165.71875,
+          "y": 389.203125,
+          "width": 140.140625,
+          "height": 44
+        },
+        "image": {
+          "alt": "Get it on Google Play",
+          "loaded": 500,
+          "box": {
+            "x": 165.71875,
+            "y": 390.3125,
+            "width": 140.140625,
+            "height": 41.765625
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "phone",
+    "width": 390,
+    "height": 844,
+    "overflow": false,
+    "links": [
+      {
+        "url": "https://play.rhiplaygames.com/",
+        "label": "Play First Guess",
+        "box": {
+          "x": 15.59375,
+          "y": 710.5,
+          "width": 358.796875,
+          "height": 50
+        },
+        "image": null
+      },
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "label": "",
+        "box": {
+          "x": 15.59375,
+          "y": 772.5,
+          "width": 173.078125,
+          "height": 51.296875
+        },
+        "image": {
+          "alt": "Download on the App Store",
+          "loaded": 3840,
+          "box": {
+            "x": 15.59375,
+            "y": 772.5,
+            "width": 173.078125,
+            "height": 51.296875
+          }
+        }
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "label": "",
+        "box": {
+          "x": 200.671875,
+          "y": 772.5,
+          "width": 172.125,
+          "height": 51.296875
+        },
+        "image": {
+          "alt": "Get it on Google Play",
+          "loaded": 500,
+          "box": {
+            "x": 200.671875,
+            "y": 772.5,
+            "width": 172.125,
+            "height": 51.296875
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "tablet",
+    "width": 800,
+    "height": 1100,
+    "overflow": false,
+    "links": [
+      {
+        "url": "https://play.rhiplaygames.com/",
+        "label": "Play First Guess",
+        "box": {
+          "x": 31.40625,
+          "y": 659.21875,
+          "width": 172.484375,
+          "height": 50
+        },
+        "image": null
+      },
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "label": "",
+        "box": {
+          "x": 215.890625,
+          "y": 657.21875,
+          "width": 182.203125,
+          "height": 54
+        },
+        "image": {
+          "alt": "Download on the App Store",
+          "loaded": 3840,
+          "box": {
+            "x": 215.890625,
+            "y": 657.21875,
+            "width": 182.203125,
+            "height": 54
+          }
+        }
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "label": "",
+        "box": {
+          "x": 410.09375,
+          "y": 657.21875,
+          "width": 181.203125,
+          "height": 54
+        },
+        "image": {
+          "alt": "Get it on Google Play",
+          "loaded": 500,
+          "box": {
+            "x": 410.09375,
+            "y": 657.21875,
+            "width": 181.203125,
+            "height": 54
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 1000,
+    "overflow": false,
+    "links": [
+      {
+        "url": "https://play.rhiplaygames.com/",
+        "label": "Play First Guess",
+        "box": {
+          "x": 142.5,
+          "y": 652.4375,
+          "width": 166.703125,
+          "height": 50
+        },
+        "image": null
+      },
+      {
+        "url": "https://apps.apple.com/app/id6820224210",
+        "label": "",
+        "box": {
+          "x": 321.203125,
+          "y": 650.4375,
+          "width": 182.203125,
+          "height": 54
+        },
+        "image": {
+          "alt": "Download on the App Store",
+          "loaded": 3840,
+          "box": {
+            "x": 321.203125,
+            "y": 650.4375,
+            "width": 182.203125,
+            "height": 54
+          }
+        }
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.rhiplaygames.firstguess",
+        "label": "",
+        "box": {
+          "x": 515.40625,
+          "y": 650.4375,
+          "width": 181.203125,
+          "height": 54
+        },
+        "image": {
+          "alt": "Get it on Google Play",
+          "loaded": 500,
+          "box": {
+            "x": 515.40625,
+            "y": 650.4375,
+            "width": 181.203125,
+            "height": 54
+          }
+        }
+      }
+    ]
+  }
+]

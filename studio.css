@@ -40,3 +40,8 @@ footer a{color:var(--orange);text-decoration:underline}
 .btn.secondary.primary-play-standard{display:inline-flex;align-items:center;justify-content:center;font:500 23px/1.3 Inter,Arial,sans-serif;min-height:62px;padding:18px 32px;border:1px solid #FE5E02;border-radius:10px;background:transparent;color:#202124;text-decoration:none}.btn.secondary.primary-play-standard:hover{background:#fff0e6}@media(max-width:650px){.hero .primary-play-standard{width:100%}}
 
 .first-guess-brand-panel{display:flex;align-items:center;justify-content:center;background:#111;border-radius:10px;width:min(440px,100%);padding:16px 22px}.first-guess-brand-panel img{display:block;width:100%;height:auto}.hero .actions>.store-badge{display:inline-flex;align-items:center;text-decoration:none;padding:0}.store-badge img{display:block;height:54px;width:auto;max-width:100%;object-fit:contain}.btn.secondary.primary-play-standard{font:500 17px/1.4 Inter,Arial,sans-serif;min-height:50px;padding:12px 20px}.hero .actions>.btn.secondary{display:inline-flex;align-items:center;justify-content:center;min-height:50px}
+
+@media (max-width:650px) {
+  .first-guess-download-actions > .store-badge { min-height:44px; }
+  .first-guess-download-actions > .store-badge img { height:min(54px, calc((92vw - 12px) / 6.76)); }
+}
